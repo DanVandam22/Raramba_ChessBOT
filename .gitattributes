@@ -1,0 +1,2 @@
+stockfish.exe filter=lfs diff=lfs merge=lfs -text
+third_party/Image-to-FEN-Converter/models/*.pth filter=lfs diff=lfs merge=lfs -text
